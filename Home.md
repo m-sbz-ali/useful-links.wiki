@@ -7,3 +7,6 @@ Welcome to the useful-links wiki!
 
 # Design Patterns
 1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html)
+
+# Cool Libraries
+[thread pool (C++11)](https://github.com/progschj/ThreadPool)
