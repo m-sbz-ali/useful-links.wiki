@@ -6,4 +6,4 @@ Welcome to the useful-links wiki!
 4. [auto pointer](https://docs.microsoft.com/en-us/cpp/standard-library/auto-ptr-class), [effective auto pointer](http://www.gotw.ca/publications/using_auto_ptr_effectively.htm)
 
 # Design Patterns
-1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html)
+1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html)
