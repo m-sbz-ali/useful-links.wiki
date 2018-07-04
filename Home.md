@@ -4,3 +4,6 @@ Welcome to the useful-links wiki!
 2. [Functors](https://www.quantstart.com/articles/Function-Objects-Functors-in-C-Part-1)
 3. [Assignment Operator](http://icu-project.org/docs/papers/cpp_report/the_anatomy_of_the_assignment_operator.html)
 4. [auto pointer](https://docs.microsoft.com/en-us/cpp/standard-library/auto-ptr-class), [effective auto pointer](http://www.gotw.ca/publications/using_auto_ptr_effectively.htm)
+
+# Design Patterns
+1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html)
