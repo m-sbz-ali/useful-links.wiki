@@ -7,6 +7,7 @@ Welcome to the useful-links wiki!
 5. [vector of threads C++11](https://thispointer.com/c11-how-to-create-vector-of-thread-objects/)
 6. [const and mutable](https://herbsutter.com/2013/01/01/video-you-dont-know-const-and-mutable/)
 7. [C++11 Multithreading-part 1](https://thispointer.com/c-11-multithreading-part-1-three-different-ways-to-create-threads/)
+8. [Initialize base class member variables in derived class ctor](https://stackoverflow.com/questions/7405740/how-can-i-initialize-base-class-member-variables-in-derived-class-constructor)
 # Design Patterns
 1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html)
 
