@@ -12,7 +12,7 @@ Welcome to the useful-links wiki!
 
 # Design Patterns 
 1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html) [Summary](https://github.com/m-sbz-ali/useful-links/wiki/Why-pass-pointer-as-reference)
-2. [The Law of Demeter (LoD) or principle of least knowledge](https://en.wikipedia.org/wiki/Law_of_Demeter)
+2. [The Law of Demeter (LoD) or principle of least knowledge](https://en.wikipedia.org/wiki/Law_of_Demeter) , Also [PDF](https://www2.ccs.neu.edu/research/demeter/papers/law-of-demeter/oopsla88-law-of-demeter.pdf)
 
 # Cool Libraries
 [thread pool (C++11)](https://github.com/progschj/ThreadPool)
