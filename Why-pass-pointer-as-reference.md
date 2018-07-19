@@ -15,4 +15,4 @@ Caller:
   `/* the object was, for some reason, either not created or destroyed */`
 `}`
 
-This means that any caller has to **promise**that the **reference is valid** and that **it will continue to be valid** throughout the execution of the function body.
+This means that any caller has to **promise** that the **reference is valid** and that **it will continue to be valid** throughout the execution of the function body.
