@@ -10,7 +10,7 @@ Welcome to the useful-links wiki!
 8. [Initialize base class member variables in derived class ctor](https://stackoverflow.com/questions/7405740/how-can-i-initialize-base-class-member-variables-in-derived-class-constructor)
 9. [How to pass unique pointer around](https://stackoverflow.com/questions/11277249/how-to-pass-stdunique-ptr-around)
 # Design Patterns
-1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html)
+1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html) [Summary](https://github.com/m-sbz-ali/useful-links/wiki/Why-pass-pointer-as-reference)
 
 # Cool Libraries
 [thread pool (C++11)](https://github.com/progschj/ThreadPool)
