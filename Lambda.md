@@ -12,7 +12,8 @@
     // Capture member variables by copy
     auto lambda_3 = [*this]() { std::cout << m_; };
 
-## Polymorphic lambda
+### Polymorphic lambda
+
 auto less_by_second = [](const auto& a, const auto& b) {
 	return a.second < b.second;
 };
@@ -22,7 +23,7 @@ auto is_second_equal(const T& bingo) {
 	return [&bingo](const auto& p) { return p.second == bingo; };
 }
 
-`void ff() {`
+void ff() {
 
 	auto farm = std::vector< std::pair<std::string, int> >{
 		{ "Bear", 5 },
