@@ -14,23 +14,23 @@
 
 ### Polymorphic lambda
 
-auto less_by_second = [](const auto& a, const auto& b) {
-	return a.second < b.second;
-};
+`auto less_by_second = [](const auto& a, const auto& b) {`
+	`return a.second < b.second;`
+`};`
 
-template <typename T>
-auto is_second_equal(const T& bingo) {
-	return [&bingo](const auto& p) { return p.second == bingo; };
-}
+`template <typename T>`
+`auto is_second_equal(const T& bingo) {`
+	`return [&bingo](const auto& p) { return p.second == bingo; };`
+`}`
 
-void ff() {
+`void ff() {`
 
-	auto farm = std::vector< std::pair<std::string, int> >{
-		{ "Bear", 5 },
-		{ "Deer", 0 },
-		{ "Pig", 4 }
-	};
-	std::sort(farm.begin(), farm.end(), less_by_second);
-	auto missing_animals = std::count_if(farm.begin(), farm.end(), is_second_equal(0));
+	`auto farm = std::vector< std::pair<std::string, int> >{`
+		`{ "Bear", 5 },`
+		`{ "Deer", 0 },`
+		`{ "Pig", 4 }`
+	`};`
+	`std::sort(farm.begin(), farm.end(), less_by_second);`
+	`auto missing_animals = std::count_if(farm.begin(), farm.end(), is_second_equal(0));`
 
-}
+`}`
