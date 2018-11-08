@@ -14,5 +14,6 @@ Welcome to the useful-links wiki!
 1. [Pimpl](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) , and this [Pimpl](https://cpppatterns.com/patterns/pimpl.html) [Summary](https://github.com/m-sbz-ali/useful-links/wiki/Why-pass-pointer-as-reference)
 2. [The Law of Demeter (LoD) or principle of least knowledge](https://en.wikipedia.org/wiki/Law_of_Demeter) , Also [PDF](https://www2.ccs.neu.edu/research/demeter/papers/law-of-demeter/oopsla88-law-of-demeter.pdf)
 3. [Abstract Factory](http://www.bogotobogo.com/DesignPatterns/abstractfactorymethod.php)
+4. [C++ object member as c call-back](https://embeddedartistry.com/blog/2017/7/10/using-a-c-objects-member-function-with-c-style-callbacks)
 # Cool Libraries
 [Thread pool (C++11)](https://github.com/progschj/ThreadPool)
