@@ -1,5 +1,6 @@
 
 ref : [c11-multithreading-part-8](https://thispointer.com/c11-multithreading-part-8-stdfuture-stdpromise-and-returning-values-from-thread/)
+
 std::future     stores a value that will be assigned in future , access value through get() before it is available, will block 
 std::promise    promises to set the value in future.
 A std::promise object shares data with its associated std::future object.
