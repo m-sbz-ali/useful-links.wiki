@@ -6,8 +6,8 @@ ref : [c11-multithreading-part-8](https://thispointer.com/c11-multithreading-par
 * A std::promise object shares data with its associated std::future object.
 
 
-Thread 1
-1. create promise: std::promise<int> promiseObj;
+
+1. Thread 1 creates promise: std::promise<int> promiseObj;
 2. fetch the std::future object from it,  std::future<int> futureObj = promiseObj.get_future();
 3. pass it to thrd 2 to set its value
 4. Thread 1 will fetch the value set by Thread 2, int val = futureObj.get();//get blocked until thread 2 sets the value
