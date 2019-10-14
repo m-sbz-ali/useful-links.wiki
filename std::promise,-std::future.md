@@ -12,3 +12,6 @@ ref : [c11-multithreading-part-8](https://thispointer.com/c11-multithreading-par
 3. pass it to thrd 2 to set its value
 4. Thread 1 will fetch the value set by Thread 2, int val = futureObj.get();//get blocked until thread 2 sets the value
 5. Sometime later Thread 2 sets the value, promiseObj.set_value(45);
+
+
+![](https://thispointer.com//wp-content/uploads/2015/06/promise.png)
